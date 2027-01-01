@@ -52,6 +52,10 @@ Run the registry app from `singleton-metrics/` so it can read `metrics.propertie
 
 Use the same compilation steps in each project directory and substitute its main class. Snake and ladder prompts for the board dimension, player count and difficulty.
 
+## Compare a simulation with a service
+
+The [rate limiter](problems/rate-limiter/) keeps counters in one Java process. The [gateway limiter](https://github.com/vimalyad/vimal-code/blob/main/src/main/java/dev/vimalcode/limits/PostgresRequestLimiter.java) coordinates requests across instances. Compare how each design selects a key, measures time and releases capacity when work ends.
+
 ## Attribution
 
 The refactoring exercises include material from Scaler School of Technology. See the [MIT license](LICENSE).
