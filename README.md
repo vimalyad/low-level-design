@@ -1,6 +1,16 @@
 # Low-level design in Java
 
-Explore ten SOLID refactoring exercises, five design pattern examples and five larger design problems. Each directory is a standalone Java project. Some exercises share class names, so compile them separately.
+Explore ten SOLID refactoring exercises, five design pattern examples and six larger design problems. Each directory is a standalone Java project. Some exercises share class names, so compile them separately.
+
+## Java fundamentals
+
+Start with [seven object-oriented programming examples](fundamentals/oop/README.md). Each has a separate source root. Run the shapes example from the repository root with JDK 21.
+
+```sh
+mkdir -p out/shapes
+javac --release 21 -d out/shapes $(find fundamentals/oop/PolyMorphism/src -name '*.java')
+java -cp out/shapes Main
+```
 
 ## Start with a working example
 
@@ -33,6 +43,7 @@ Run the registry app from `singleton-metrics/` so it can read `metrics.propertie
 
 | Project | Focus | Main class |
 | --- | --- | --- |
+| [Rate limiter](problems/rate-limiter/) | Per-user quotas, window strategies and key extraction | `Main` |
 | [Pen](problems/pen/) | Composition and writing behavior | `Pen.src.Main` |
 | [Snake and ladder](problems/snake-and-ladder-game/) | Board setup and turns | `SnakeAndLadderGame.src.Main` |
 | [Parking lot](problems/multi-level-parking-lot-system/) | Slot selection and pricing | `MultiLevelParkingLotSystem.src.Main` |
